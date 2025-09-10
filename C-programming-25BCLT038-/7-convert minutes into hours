@@ -1,0 +1,10 @@
+ #include <stdio.h>
+ int main() 
+{
+    int m,h;
+    printf("Enter minutes: ");
+    scanf("%d", &m);
+h=m/60;
+    printf("%d minutes = %d hours", m, h);
+    return 0;
+}

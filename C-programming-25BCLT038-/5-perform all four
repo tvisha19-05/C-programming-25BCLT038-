@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main() {
+    int a, b, c, d,e,f;
+    printf("Enter the first number: ");
+    scanf("%d", &a);
+    printf("Enter the second number: ");
+    scanf("%d", &b);
+    c = a + b;
+    d = a - b;
+    e = a * b;
+    f = a / b;
+    printf("The sum of %d and %d is %d\n", a, b, c);
+printf("The subtraction of %d and %d is %d\n", a, b, d);
+printf("The multiplication of %d and %d is %d\n", a, b, e);
+printf("The division of %d and %d is %d\n", a, b, f);
+
+    return 0;
+}
